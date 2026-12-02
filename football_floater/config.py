@@ -10,25 +10,35 @@ LEAGUES = {
         "short": "PL",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/eng.1.png",
     },
-    "ger.1": {
-        "name": "Bundesliga",
-        "short": "BL",
-        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/ger.1.png",
-    },
     "esp.1": {
         "name": "La Liga",
         "short": "LL",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/esp.1.png",
+    },
+    "ger.1": {
+        "name": "Bundesliga",
+        "short": "BL",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/ger.1.png",
     },
     "ita.1": {
         "name": "Serie A",
         "short": "SA",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/ita.1.png",
     },
+    "fra.1": {
+        "name": "Ligue 1",
+        "short": "L1",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+    },
     "uefa.champions": {
         "name": "UEFA Champions League",
         "short": "UCL",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    },
+    "uefa.europa": {
+        "name": "UEFA Europa League",
+        "short": "UEL",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
     },
 }
 REFRESH_RATE = 90

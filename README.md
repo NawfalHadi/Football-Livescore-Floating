@@ -1,6 +1,6 @@
 # Football Floater
 
-Desktop **live-score overlay** for football broadcasts. Glass ticker, small Live dock, optional free-float match pills. Scores from ESPN (Premier League, Bundesliga, La Liga, Champions League).
+Desktop **live-score overlay** for football broadcasts. Glass ticker, small Live dock, optional free-float match pills. Scores from ESPN (Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Champions League, Europa League).
 
 Built for watching a stream on **Windows**: stay on top, chroma-key friendly, out of the way until you need it. Linux is a best-effort compat build (solid glass panels when transparency is unavailable).
 
