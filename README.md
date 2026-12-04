@@ -1,4 +1,4 @@
-# Football Floater
+# Football Floater (ofcourse all of this are a.i)
 
 Desktop **live-score overlay** for football broadcasts. Frosted-glass running ticker, movable Live control dock, optional free-float match pills, and live match timelines.
 
