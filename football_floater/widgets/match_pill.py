@@ -624,8 +624,8 @@ class MatchPill(tk.Toplevel):
         oy = (h - sh) // 2
         self.goal_host.place(x=ox, y=oy, width=sw, height=sh)
         if getattr(self, "_goal_mid_placed", False) and self._layout == "goal":
-            self.lbl_clock.place(relx=0.5, rely=0.38, anchor="center")
-            self.row_alert.place(relx=0.5, rely=0.68, anchor="center")
+            self.lbl_clock.place(relx=0.5, rely=0.30, anchor="center")
+            self.row_alert.place(relx=0.5, rely=0.70, anchor="center")
 
     def _place_sub_host(self, y_off: float = 0, x_off: float = 0, scale: float = 1.0):
         w, h = self._clip_size()
